@@ -6,3 +6,5 @@
 ### **Plan za sledeću verziju:**
 * _Raditi na razvoju aplikacija_
 * _Uskladiti pokrete nad hardverom sa komandama u aplikaciji_
+
+![GUI](https://github.com/MATF-RS19/RS016-embedded-gesture-board/blob/master/GUI/img/sc01.png)
