@@ -7,4 +7,5 @@
 * _Raditi na razvoju aplikacija_
 * _Uskladiti pokrete nad hardverom sa komandama u aplikaciji_
 
-![GUI](https://github.com/MATF-RS19/RS016-embedded-gesture-board/blob/master/GUI/img/sc01.png)
+![GUI](https://github.com/MATF-RS19/RS016-embedded-gesture-board/blob/master/screenshots/sc01.png)
+![tetris](https://github.com/MATF-RS19/RS016-embedded-gesture-board/blob/master/screenshots/sc02.png)
