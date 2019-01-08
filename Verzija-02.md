@@ -1,5 +1,6 @@
 ### **Urađeno:**
 * _Podešena i testirana serijska komunikacija_
+* _Uvedene klase za i2c, uart i gesture_
 * _Radna verzija jedne od aplikacija (tetris)_
 * _Radna verzija GUI-ja_
 
